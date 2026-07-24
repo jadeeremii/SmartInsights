@@ -1,0 +1,183 @@
+* {
+    box-sizing:border-box;
+}
+
+
+body {
+
+    margin:0;
+
+    font-family:
+    Arial, sans-serif;
+
+    background:
+    linear-gradient(
+        135deg,
+        #eef5ff,
+        #ffffff
+    );
+
+}
+
+
+
+.app {
+
+    width:900px;
+
+    margin:50px auto;
+
+}
+
+
+
+header {
+
+    text-align:center;
+
+    margin-bottom:40px;
+
+}
+
+
+
+header h1 {
+
+    font-size:42px;
+
+    color:#163a5c;
+
+}
+
+
+
+.upload-card,
+.card {
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:16px;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,.08);
+
+    margin-bottom:25px;
+
+}
+
+
+
+#dropZone {
+
+    border:2px dashed #163a5c;
+
+    padding:40px;
+
+    text-align:center;
+
+    border-radius:15px;
+
+    background:#f8fbff;
+
+    margin-bottom:20px;
+
+}
+
+
+
+#dropZone.dragover {
+
+    background:#e3f0ff;
+
+}
+
+
+
+button {
+
+    background:#163a5c;
+
+    color:white;
+
+    border:none;
+
+    padding:14px 25px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+}
+
+
+
+button:hover {
+
+    background:#245d8f;
+
+}
+
+
+
+.metrics {
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(3,1fr);
+
+    gap:20px;
+
+}
+
+
+
+.card h2 {
+
+    color:#163a5c;
+
+}
+
+
+
+.card h3 {
+
+    color:#555;
+
+}
+
+
+
+li {
+
+    margin:10px 0;
+
+}
+
+
+
+.hidden {
+
+    display:none;
+
+}
+
+
+
+#status {
+
+    color:#555;
+
+    margin-top:15px;
+
+}
+
+
+
+canvas {
+
+    max-height:300px;
+
+}

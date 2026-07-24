@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>SmartInsights</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <header>
+        <h1>SmartInsights</h1>
+        <p>AI-powered financial document analysis</p>
+    </header>
+
+
+    <section class="upload-card">
+
+        <h2>Upload Financial Report</h2>
+
+        <div id="dropZone">
+
+            <p>Drag & drop your PDF here</p>
+
+            <p>or</p>
+
+            <input
+                type="file"
+                id="fileInput"
+                accept=".pdf"
+            >
+
+        </div>
+
+
+        <button id="uploadBtn">
+            Analyze Document
+        </button>
+
+
+        <p id="status"></p>
+
+    </section>
+
+
+
+    <section id="dashboard" class="dashboard hidden">
+
+
+        <div class="card">
+
+            <h2>Executive Summary</h2>
+
+            <p id="summary"></p>
+
+        </div>
+
+
+
+        <div class="metrics">
+
+
+            <div class="card">
+                <h3>Revenue</h3>
+                <p id="revenue"></p>
+            </div>
+
+
+            <div class="card">
+                <h3>Profit</h3>
+                <p id="profit"></p>
+            </div>
+
+
+            <div class="card">
+                <h3>Growth</h3>
+                <p id="growth"></p>
+            </div>
+
+
+        </div>
+
+
+
+        <div class="card">
+
+            <h2>Financial Overview</h2>
+
+            <canvas id="financialChart"></canvas>
+
+        </div>
+
+
+
+        <div class="card">
+
+            <h2>Risks</h2>
+
+            <ul id="risks"></ul>
+
+        </div>
+
+
+
+        <div class="card">
+
+            <h2>Opportunities</h2>
+
+            <ul id="opportunities"></ul>
+
+        </div>
+
+
+
+        <div class="card">
+
+            <h2>Investment Insights</h2>
+
+            <ul id="insights"></ul>
+
+        </div>
+
+
+    </section>
+
+
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+
+</html>
